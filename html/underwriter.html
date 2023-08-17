@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .navbar {
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        .navbar a {
+            float: left;
+            font-size: 16px;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+
+        .dropdown .dropbtn {
+            font-size: 16px;
+            border: none;
+            outline: none;
+            color: black;
+            padding: 12px 12px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+        }
+
+        .navbar a:hover,
+        .dropdown:hover .dropbtn {
+            background-color: white;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            float: none;
+            color: black;
+            padding: 12px 12px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+
+        a:link {
+            text-decoration: none;
+        }
+
+        a:visited {
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:active {
+            text-decoration: underline;
+        }
+    </style>
+    <title>Cymbal Insurance</title>
+</head>
+
+<body>
+    <header class="header" id="top">
+        <div class="w3-top">
+            <div class="w3-bar  w3-card header">
+                <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+                    href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i
+                        class="fa fa-bars"></i></a>
+                <img src="logo.png" href="#top" height="55px" class="w3-bar-item w3-button w3-padding-large " />
+                <span class="w3-right" width="100px">
+                    <div class="dropdown">
+                        <button class="dropbtn">Login
+                            <i class="fa fa-caret-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="/index.html">Customer</a>
+                            <a href="/agent.html">Agent</a>
+                            <a href="/underwriter.html">Underwriter</a>
+                            <a href="/analytics.html">Analytics</a>
+                        </div>
+                    </div>
+                    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Home</a>
+                    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Invest</a>
+                    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Contact</a>
+                </span>
+            </div>
+        </div>
+
+
+    </header>
+
+    <main>
+        <div class="w3-animate-left " id="home">
+            <div class="hero-section-main">
+                <div class="hero-section-into-text w3-margin-top">
+                    <h1 class="gOb7ke qtvLPe">
+                        <h2 class="welcome-msg w3-center">Welcome to Underwriting Hub, Sunil!<span
+                                class="ql-cursor">&#xFEFF;</span></h2>
+                    </h1>
+                    <br />
+                    <h4>Your assigned cases</h4>
+                    <div class="div-table">
+                        <table class="styled-table">
+                            <thead>
+                                <tr>
+                                    <th>Case Number</th>
+                                    <th>Applicant Name</th>
+                                    <th>Application Summary</th>
+                                    <th>Status</th>
+                                    <th>Proposed Action(s)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>45344</td>
+                                    <td>Reema</td>
+                                    <td>
+                                        <span>
+                                            <b>Initial Customer Contact:</b> 05/September/2023 4:40pm<br />
+                                            Reema contacted the BOT on Cymbal website and was suggested Arogya Sanjeevani and Samporna Suraksha plan.<br />
+                                            <b>Tranfer to Agent:</b> 05/September/2023 4:49pm <br />
+                                            On deeper discussion, it was discovered that Reema had Diabetes and is
+                                            looking for policy that would cover her medication and treatments from day
+                                            1. <br />
+                                            <b>Agent suggestion(s):</b> 'Energy Diabetic Plan' <br />
+                                            <b>Email with Submission Details Sent:</b> 05/September/2023 4:55pm <br />
+                                            <b>Application form recieved from Reema:</b> 05/September/2023 6:35pm
+                                            <br />
+                                            <div class="w3-center">
+                                                <button onclick="document.getElementById('id01').style.display='block'"
+                                                    class="w3-button w3-round w3-blue">View Submission
+                                                </button>
+
+                                                <div id="id01" class="w3-modal">
+                                                    <div class="w3-modal-content w3-animate-zoom w3-card-4" style="height:90%; width:90%;">
+                                                        <header class="w3-container case-modal">
+                                                            <span
+                                                                onclick="document.getElementById('id01').style.display='none'"
+                                                                class="w3-button w3-display-topright">&times;</span>
+                                                            <h3>Case Summary</h3>
+                                                        </header>
+                                                        <div class="w3-container div-modal w3-center w3-padding-24">
+                                                            <img src="DocParserSummary_TKDemo.JPG" alt="AppForm"
+                                                                width="800" height="400">&nbsp;&nbsp;
+                                                            <a href="https://docs.google.com/spreadsheets/d/1LH8BWQ-2hzruI1iqO4f1NTu3mfOtx_GgN236lG7unzw/edit?resourcekey=0-hcbgGOB-7BEQ3LpGOhtvAQ#gid=0"
+                                                                target="_blank">
+                                                                <img src="GSheets.JPG" alt="Sheets" width="300"
+                                                                    height="300">
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </span>
+                                    </td>
+                                    <td><span style="color:red">DOCUMENTS MISSING</span></td>
+                                    <td class="w3-center">
+                                        <button class="w3-btn w3-round genai-button"
+                                            onclick="window.open('https://mail.google.com/mail/u/0/#inbox?compose=new')">
+                                            <img src="gmail.png" alt="Gmail" width="20" height="20">&nbsp;&nbsp;Send
+                                            Email
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </main>
+
+
+
+    </div>
+
+    </div>
+    <!-- Customer Feedback-->
+
+
+    </div>
+
+    </div><br>
+
+
+    <div class=" w3-highway-blue w3-padding-large" id="footer">
+        <p class="w3-center logo">© 2023 - Cymbal <span>Insurance</span> - All rights reserved</p>
+    </div>
+
+    <script>
+        function myFunction() {
+            var x = document.getElementById("navDemo");
+            if (x.className.indexOf("w3-show") == -1) {
+                x.className += " w3-show";
+            } else {
+                x.className = x.className.replace(" w3-show", "");
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      
+      .navbar {
+        overflow: hidden;
+        background-color: #333;
+      }
+
+      .navbar a {
+        float: left;
+        font-size: 16px;
+        color: white;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+      }
+
+      .dropdown {
+        float: left;
+        overflow: hidden;
+      }
+
+      .dropdown .dropbtn {
+        font-size: 16px;  
+        border: none;
+        outline: none;
+        color: black;
+        padding: 12px 12px;
+        background-color: inherit;
+        font-family: inherit;
+        margin: 0;
+      }
+
+      .navbar a:hover, .dropdown:hover .dropbtn {
+        background-color: white;
+      }
+
+      .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #f9f9f9;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+      }
+
+      .dropdown-content a {
+        float: none;
+        color: black;
+        padding: 12px 12px;
+        text-decoration: none;
+        display: block;
+        text-align: left;
+      }
+
+      .dropdown-content a:hover {
+        background-color: #ddd;
+      }
+
+      .dropdown:hover .dropdown-content {
+        display: block;
+      }
+
+
+        a:link {
+            text-decoration: none;
+        }
+
+        a:visited {
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:active {
+            text-decoration: underline;
+        }
+    </style>
+    <title>Cymbal Insurance</title>
+</head>
+<body>
+    <header class="header" id="top">
+        <div class="w3-top">
+            <div class="w3-bar  w3-card header">
+              <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+              <img src ="logo.png" href="#top" height="55px" class="w3-bar-item w3-button w3-padding-large " />
+              <span class="w3-right" width="100px">
+              <div class="dropdown">
+                  <button class="dropbtn">Login 
+                    <i class="fa fa-caret-down"></i>
+                  </button>
+                  <div class="dropdown-content">
+                    <a href="#">Customer</a>
+                    <a href="agent.html">Agent</a>
+                    <a href="underwriter.html">Underwriter</a>
+                    <a href="analytics.html">Analytics</a>
+                  </div>
+              </div> 
+              <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Home</a>
+              <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Invest</a>
+              <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Contact</a>
+            </span>
+            </div>
+          </div>
+  
+         
+    </header>
+<main>
+    <div  class="w3-animate-left " id="home">
+        <div class="hero-section-main">
+           <div class="hero-section-into-text w3-margin-top">
+               <h1 class="gOb7ke qtvLPe"><h1>The new way to Insurance starts here<span class="ql-cursor">&#xFEFF;</span></h1></h1>
+              <p = ">
+                "Our team of experienced healthcare professionals is dedicated to helping you get the care you need, when you need it. We're here to answer your questions, guide you through the insurance process, and make sure you're getting the most out of your plan"
+
+              </p>
+              
+               <div class="w3-text-white l " style="margin-top:60px">
+                 <p >Follow us on Social media</p>
+                 <div class="w3-margin-top">
+
+  
+              <a href="#">  <i class="fa fa-facebook-official w3-hover-opacity icons" ></i></a> 
+              <a href="#"><i class="fa fa-instagram w3-hover-opacity icons" ></i></a> 
+              <a href="#"><i class="fa fa-snapchat w3-hover-opacity icons"></i></a>  
+              <a href="#"><i class="fa fa-pinterest-p w3-hover-opacity icons" ></i></a>  
+              <a href="#"><i class="fa fa-twitter w3-hover-opacity icons"></i></a>  
+              <a href="#"><i class="fa fa-linkedin w3-hover-opacity icons"></i></a>  
+              </div>
+               </div>
+               <a href="#new-arrivals" class="" >
+                <button class="w3-text-white w3-small w3-round w3-red w3-btn w3-margin-top"  >New Products
+                  
+                </button>
+               </a>
+               
+           </div>
+        </div>    
+        </div>
+    
+    </div>
+  </main>
+  
+  
+    
+     </div>
+     
+    
+   
+
+   </div>
+<!-- Customer Feedback-->
+
+
+</div>
+
+</div><br>
+  
+
+<div style="height:40%;width:60%; position:absolute; bottom:50px; right:20px;">
+                    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger-cx/prod/df-messenger.min.js?v=1"></script>
+                    <df-messenger 
+                      agent-id="c737c902-e3ba-4752-ad6c-786d5517adb7"
+                      language-code="en"
+                      intent="START" 
+                      wait-open="true"
+                      chat-title="Cymbal Insurance Advisor"
+                      df-cx="true">
+                      
+                    <df-messenger-chat
+                      aria-expanded="false"
+                      content="width=device-width, initial-scale=0.75
+                      bot-writing-text="typing..."
+                      placeholder-text="Enter your Query">
+                      </df-messenger-chat>
+                    </df-messenger>
+    </df-messenger>
+    </div>
+    <div class=" w3-highway-blue w3-padding-large" id="footer">
+        <p class="w3-center logo">© 2023 - Cymbal <span>Insurance</span> - All rights reserved</p>
+      </div>
+    <script>
+        function myFunction() {
+          var x = document.getElementById("navDemo");
+          if (x.className.indexOf("w3-show") == -1) {
+            x.className += " w3-show";
+          } else { 
+            x.className = x.className.replace(" w3-show", "");
+          }
+        }
+    </script>
+</body>
+</html>

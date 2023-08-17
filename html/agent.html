@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+  
+  <style>
+    
+    .navbar {
+      overflow: hidden;
+      background-color: #333;
+    }
+
+    .navbar a {
+      float: left;
+      font-size: 16px;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    .dropdown {
+      float: left;
+      overflow: hidden;
+    }
+
+    .dropdown .dropbtn {
+      font-size: 16px;  
+      border: none;
+      outline: none;
+      color: black;
+      padding: 12px 12px;
+      background-color: inherit;
+      font-family: inherit;
+      margin: 0;
+    }
+
+    .navbar a:hover, .dropdown:hover .dropbtn {
+      background-color: white;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f9f9f9;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      float: none;
+      color: black;
+      padding: 12px 12px;
+      text-decoration: none;
+      display: block;
+      text-align: left;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+
+      a:link {
+          text-decoration: none;
+      }
+
+      a:visited {
+          text-decoration: none;
+      }
+
+      a:hover {
+          text-decoration: underline;
+      }
+
+      a:active {
+          text-decoration: underline;
+      }
+  </style>
+  <title>Cymbal Insurance</title>
+</head>
+<body>
+  <header class="header" id="top">
+      <div class="w3-top">
+          <div class="w3-bar  w3-card header">
+            <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+            <img src ="logo.png" href="#top" height="55px" class="w3-bar-item w3-button w3-padding-large " />
+            <span class="w3-right" width="100px">
+            <div class="dropdown">
+                <button class="dropbtn">Login 
+                  <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="dropdown-content">
+                  <a href="#">Customer</a>
+                  <a href="agent.html">Agent</a>
+                  <a href="underwriter.html">Underwriter</a>
+                  <a href="analytics.html">Analytics</a>
+                </div>
+            </div> 
+            <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Home</a>
+            <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Invest</a>
+            <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Contact</a>
+          </span>
+          </div>
+        </div>
+
+       
+  </header>
+  <main>
+    <div class="w3-animate-left " id="home">
+
+      <div class="hero-section-main">
+
+        <div class="hero-section-into-text w3-margin-top">
+
+          <h1 class="gOb7ke qtvLPe">
+            <h2 class="welcome-msg w3-center">Welcome to Agent Workbench, Manmeet!<span class="ql-cursor">&#xFEFF;</span></h2>
+          </h1>
+          <p=">
+
+            <div class="div-table w3-center">
+            <table class="styled-table">
+              <thead>
+                <tr>
+
+                  <th>Customer Name</th>
+                  <th>Submission Number</th>
+                  <th>Application Status</th>
+                  <th>Application Case Summary</th>
+                  <th>GenAI Enterprise Search</th>
+                  <th>Email</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Reema</td>
+                  <td>BH0823UAEBD</td>
+                  <td id="case-status-email">Submission Email Pending</td>
+                  <td class="w3-center">
+                    
+                    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-round case-summary">Application Case Summary
+                    </button>
+                    
+                    <div id="id01" class="w3-modal">
+                      <div class="w3-modal-content w3-animate-zoom w3-card-4">
+                        <header class="w3-container case-modal">
+                          <span onclick="document.getElementById('id01').style.display='none'"
+                               class="w3-button w3-display-topright">&times;</span>
+                          <h3>Case Summary</h3>
+                        </header>
+                        <div class="w3-container div-modal w3-left-align w3-padding-24">
+                          Initial Customer Contact: 05/September/2023 4:40pm <br>
+                          Reema contacted the BOT on Cymbal website and was suggested Arogya Sanjeevani and Samporna Suraksha based on her initial ask. <br> 
+                          Transfer to Agent: 05/September/2023 4:49pm  <br>
+                          Reema is asking about pre-existing condition, which is Diabetics and wants cover from day 1 to continue her treatments. This is when she was transferred to the agent. <br>
+                           
+                        </div>
+                      </div>
+                    </div> 
+                  </td>
+                  <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" id="searchWidgetTrigger4">
+                  <!-- Gen App Builder widget bundle -->
+                  <!-- Gen App Builder widget bundle -->
+                  <script src="https://cloud.google.com/ai/gen-app-builder/client"></script>
+
+                  <!-- Search widget element is not visible by default -->
+                  <gen-search-widget
+                      configId="e92130ab-ce0c-4ff2-b636-81b29ac38060"
+                      triggerId="searchWidgetTrigger4"
+                      style="white-space: normal;text-align: left">
+                  </gen-search-widget>
+                  <!-- Element that opens the widget on click. It does not have to be an input -->
+                  &#128269 GenAI Enterprise Search
+                </button>
+                </td>
+                <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" onclick="window.open('https://mail.google.com/mail/u/0/#inbox?compose=new')">
+                        <img src="gmail.png" alt="Gmail" width="20" height="20">&nbsp;&nbsp;Send Email
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Kirthi</td>
+                  <td>HA9823UAEAW</td>
+                  <td id="case-status-pending">Received (Pending Review)</td>
+                  <td class="w3-center">
+                    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-round case-summary">Application Case Summary
+                    </button>
+                    <div id="id01" class="w3-modal">
+                      <div class="w3-modal-content w3-animate-zoom w3-card-4">
+                        <header class="w3-container case-modal">
+                          <span onclick="document.getElementById('id01').style.display='none'"
+                               class="w3-button w3-display-topright">&times;</span>
+                          <h3>Case Summary</h3>
+                        </header>
+                        <div class="w3-container div-modal w3-left-align w3-padding-24">
+                            Initial Customer Contact: 09/June/2023 4:40pm <br>
+                            Kirthi contacted the BOT on Cymbal website and was suggested Arogya Sanjeevani and Samporna Suraksha plan. <br> 
+                            Transfer to Agent: 09/June/2023 4:49pm <br>
+                            On deeper discussion, it was discovered that Kirthi had Diabetics and is looking for policy that would 
+                            cover her medication and treatments from day 1. Agent suggested 'Energy Diabetic Plan'. <br> 
+                            Email with Submission Details Sent: 09/June/2023 5:20pm <br>
+                            Apllication form recieved from Reema: 10/June/2023 8:00pm   
+                        </div>
+                      </div>
+                    </div> 
+                  </td>
+                  <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" id="searchWidgetTrigger1">
+                  <!-- Gen App Builder widget bundle -->
+                  <!-- Gen App Builder widget bundle -->
+                  <script src="https://cloud.google.com/ai/gen-app-builder/client"></script>
+
+                  <!-- Search widget element is not visible by default -->
+                  <gen-search-widget
+                      configId="e92130ab-ce0c-4ff2-b636-81b29ac38060"
+                      triggerId="searchWidgetTrigger1">
+                  </gen-search-widget>
+                  <!-- Element that opens the widget on click. It does not have to be an input -->
+                  &#128269 GenAI Enterprise Search
+                </button>
+                  </td>
+                  <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" onclick="window.location.href='https://mail.google.com/mail/u/0/#inbox?compose=new'">
+                        <img src="gmail.png" alt="Gmail" width="20" height="20">&nbsp;&nbsp;Send Email
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Sanhita</td>
+                  <td>HB0823UAEAD</td>
+                  <td id="case-status-submitted">Application Submitted </td>
+                  <td class="w3-center">
+                    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-round case-summary">Application Case Summary
+                    </button>
+                    <div id="id01" class="w3-modal">
+                      <div class="w3-modal-content w3-animate-zoom w3-card-4">
+                        <header class="w3-container case-modal">
+                          <span onclick="document.getElementById('id01').style.display='none'"
+                               class="w3-button w3-display-topright">&times;</span>
+                          <h3>Case Summary</h3>
+                        </header>
+                        <div class="w3-container div-modal w3-left-align w3-padding-24">
+                            Initial Customer Contact: 09/June/2023 4:40pm <br>
+                            Sanhita contacted the BOT on Cymbal website and was suggested Arogya Sanjeevani and Samporna Suraksha plan. <br> 
+                            Transfer to Agent: 09/June/2023 4:49pm <br>
+                            On deeper discussion, it was discovered that Sanhita had Diabetics and is looking for policy that would 
+                            cover her medication and treatments from day 1. Agent suggested 'Energy Diabetic Plan'. <br> 
+                            Email with Submission Details Sent: 09/June/2023 5:20pm <br>
+                            Apllication form recieved from Reema: 10/June/2023 8:00pm  
+                        </div>
+                      </div>
+                    </div> 
+                  </td>
+                  <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" id="searchWidgetTrigger2">
+                  <!-- Gen App Builder widget bundle -->
+                  <!-- Gen App Builder widget bundle -->
+                  <script src="https://cloud.google.com/ai/gen-app-builder/client"></script>
+
+                  <!-- Search widget element is not visible by default -->
+                  <gen-search-widget
+                      configId="e92130ab-ce0c-4ff2-b636-81b29ac38060"
+                      triggerId="searchWidgetTrigger2">
+                  </gen-search-widget>
+                  <!-- Element that opens the widget on click. It does not have to be an input -->
+                  &#128269 GenAI Enterprise Search
+                </button>
+                </td>
+                <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" onclick="window.location.href='https://mail.google.com/mail/u/0/#inbox?compose=new'">
+                        <img src="gmail.png" alt="Gmail" width="20" height="20">&nbsp;&nbsp;Send Email
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ravi</td>
+                  <td>HA9823UAEAW</td>
+                  <td id="case-status-pending">Received (Pending Review)</td>
+                  <td class="w3-center">
+                    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-round case-summary">Application Case Summary
+                    </button>
+                    <div id="id01" class="w3-modal">
+                      <div class="w3-modal-content w3-animate-zoom w3-card-4">
+                        <header class="w3-container case-modal">
+                          <span onclick="document.getElementById('id01').style.display='none'"
+                               class="w3-button w3-display-topright">&times;</span>
+                          <h3>Case Summary</h3>
+                        </header>
+                        <div class="w3-container div-modal w3-left-align w3-padding-24">
+                            Initial Customer Contact: 09/June/2023 4:40pm <br>
+                            Ravi contacted the BOT on Cymbal website and was suggested Arogya Sanjeevani and Samporna Suraksha plan. <br> 
+                            Transfer to Agent: 09/June/2023 4:49pm <br>
+                            On deeper discussion, it was discovered that Ravi had Diabetics and is looking for policy that would 
+                            cover her medication and treatments from day 1. Agent suggested 'Energy Diabetic Plan'. <br> 
+                            Email with Submission Details Sent: 09/June/2023 5:20pm <br>
+                            Apllication form recieved from Reema: 10/June/2023 8:00pm  
+                        </div>
+                      </div>
+                    </div> 
+                  </td>
+                  <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" id="searchWidgetTrigger3">
+                  <!-- Gen App Builder widget bundle -->
+                  <!-- Gen App Builder widget bundle -->
+                  <script src="https://cloud.google.com/ai/gen-app-builder/client"></script>
+
+                  <!-- Search widget element is not visible by default -->
+                  <gen-search-widget
+                      configId="e92130ab-ce0c-4ff2-b636-81b29ac38060"
+                      triggerId="searchWidgetTrigger3">
+                  </gen-search-widget>
+                  <!-- Element that opens the widget on click. It does not have to be an input -->
+                  &#128269 GenAI Enterprise Search
+                </button>
+                </td>
+                <td class="w3-center">
+                    <button class="w3-btn w3-round genai-button" onclick="window.location.href='https://mail.google.com/mail/u/0/#inbox?compose=new'">
+                        <img src="gmail.png" alt="Gmail" width="20" height="20">&nbsp;&nbsp;Send Email
+                    </button>
+                  </td>
+                </tr>
+                <!-- and so on... -->
+              </tbody>
+            </table>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </main>
+  </div>
+  </div>
+  <!-- Customer Feedback-->
+
+
+  </div>
+
+  </div><br>
+
+
+  <div class=" w3-highway-blue w3-padding-large" id="footer">
+    <p class="w3-center logo">© 2023 - Cymbal <span>Insurance</span> - All rights reserved</p>
+  </div>
+
+  <script>
+    function myFunction() {
+          var x = document.getElementById("navDemo");
+          if (x.className.indexOf("w3-show") == -1) {
+            x.className += " w3-show";
+          } else { 
+            x.className = x.className.replace(" w3-show", "");
+          }
+        }
+  </script>
+</body>
+
+</html>
