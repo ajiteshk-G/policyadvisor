@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
     <style>
       
       .navbar {
@@ -89,6 +91,14 @@
         }
     </style>
     <title>Cymbal Insurance</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script defer>
+      document.addEventListener('df-messenger-loaded', function (event) {
+        $dfMessengerWrapper = document.querySelector('df-messenger').shadowRoot.querySelector('.wrapper').querySelector('.chat-bubble-default-wrapper').querySelector('df-messenger-chat-bubble').shadowRoot.querySelector('.container').querySelector('.chat-wrapper');
+        $dfMessengerWrapper.style.height = "300px";
+        $dfMessengerWrapper.style.width = "450px";
+    });
+    </script>
 </head>
 <body>
     <header class="header" id="top">
@@ -122,7 +132,6 @@
         <div class="hero-section-main">
            <div class="hero-section-into-text w3-margin-top">
                <h1 class="gOb7ke qtvLPe"><h1>The new way to Insurance starts here<span class="ql-cursor">&#xFEFF;</span></h1></h1>
-              <p = ">
                 "Our team of experienced healthcare professionals is dedicated to helping you get the care you need, when you need it. We're here to answer your questions, guide you through the insurance process, and make sure you're getting the most out of your plan"
 
               </p>
@@ -169,7 +178,7 @@
 </div><br>
   
 
-<div style="height:40%;width:60%; position:absolute; bottom:50px; right:20px;">
+<div style="height:40%; width:60%; position:absolute; bottom:50px; right:20px;">
                     <script src="https://www.gstatic.com/dialogflow-console/fast/messenger-cx/prod/df-messenger.min.js?v=1"></script>
                     <df-messenger 
                       agent-id="c737c902-e3ba-4752-ad6c-786d5517adb7"
@@ -179,12 +188,12 @@
                       chat-title="Cymbal Insurance Advisor"
                       df-cx="true">
                       
-                    <df-messenger-chat
+                    <!-- <df-messenger-chat
                       aria-expanded="false"
                       content="width=device-width, initial-scale=0.75
                       bot-writing-text="typing..."
                       placeholder-text="Enter your Query">
-                      </df-messenger-chat>
+                      </df-messenger-chat> -->
                     </df-messenger>
     </df-messenger>
     </div>
