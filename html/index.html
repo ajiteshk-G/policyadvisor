@@ -9,8 +9,6 @@
     <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-
     <style>
       
       .navbar {
@@ -92,13 +90,15 @@
     </style>
     <title>Cymbal Insurance</title>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-    <script defer>
-      document.addEventListener('df-messenger-loaded', function (event) {
+    <script>
+      $(document).ready( () => {
+        document.querySelector('df-messenger').addEventListener('click', function (event) {
         $dfMessengerWrapper = document.querySelector('df-messenger').shadowRoot.querySelector('.wrapper').querySelector('.chat-bubble-default-wrapper').querySelector('df-messenger-chat-bubble').shadowRoot.querySelector('.container').querySelector('.chat-wrapper');
-        $dfMessengerWrapper.style.height = "300px";
-        $dfMessengerWrapper.style.width = "450px";
+          $dfMessengerWrapper.style.height = "600px";
+          $dfMessengerWrapper.style.width = "900px";
+      });
     });
-    </script>
+  </script>
 </head>
 <body>
     <header class="header" id="top">
