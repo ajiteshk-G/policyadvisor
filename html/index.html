@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <link rel="stylesheet" href="https://www.w3schools.com/lib/w3-colors-flat.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
@@ -88,18 +88,9 @@
     a:active {
       text-decoration: underline;
     }
+
   </style>
   <title>Cymbal Insurance</title>
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-  <script>
-    $(document).ready(() => {
-      document.querySelector('df-messenger').addEventListener('click', function (event) {
-        $dfMessengerWrapper = document.querySelector('df-messenger').shadowRoot.querySelector('.wrapper').querySelector('.chat-bubble-default-wrapper').querySelector('df-messenger-chat-bubble').shadowRoot.querySelector('.container').querySelector('.chat-wrapper');
-        $dfMessengerWrapper.style.height = "600px";
-        $dfMessengerWrapper.style.width = "900px";
-      });
-    });
-  </script>
 </head>
 
 <body>
@@ -133,34 +124,23 @@
   <main>
     <div class="w3-animate-left " id="home">
       <div class="hero-section-main">
-        <div class="hero-section-into-text w3-margin-top" style="width:30%">
+        <div class="hero-section-into-text w3-margin-top" id="display-logo" style="width:30%">
           <img src="Cymbal.png" style="max-width: 80%; max-height: 90%;"/>
           <p>
-            <div style="font-size:40px">The new way to Insurance starts here!<span class="ql-cursor">&#xFEFF;</span></div>
+          <div style="font-size:40px">The new way to Insurance starts here!<span class="ql-cursor">&#xFEFF;</span></div>
           </p>
         </div>
-        <div style= "width:70%">
+        <div id="display-content" style="width:90%">
           <img src="home.png" style="max-width: 90%; max-height: 100%; margin-top: 10%;" />
         </div>
 
       </div><br>
 
-
-      <div style="height:40%; width:60%; position:absolute; bottom:50px; right:20px;">
-        <script
-          src="https://www.gstatic.com/dialogflow-console/fast/messenger-cx/prod/df-messenger.min.js?v=1"></script>
-        <df-messenger agent-id="c737c902-e3ba-4752-ad6c-786d5517adb7" language-code="en" intent="START" wait-open="true"
-          chat-title="Cymbal Insurance Advisor" df-cx="true">
-
-          <!-- <df-messenger-chat
-                      aria-expanded="false"
-                      content="width=device-width, initial-scale=0.75
-                      bot-writing-text="typing..."
-                      placeholder-text="Enter your Query">
-                      </df-messenger-chat> -->
-        </df-messenger>
-        </df-messenger>
-      </div>
+      <script src="https://www.gstatic.com/dialogflow-console/fast/messenger-cx/prod/df-messenger.min.js?v=1">
+      </script>
+      <df-messenger agent-id="c737c902-e3ba-4752-ad6c-786d5517adb7" language-code="en" intent="START" wait-open="true"
+        chat-title="Cymbal Insurance Advisor" df-cx="true">
+      </df-messenger>
       <div class=" w3-highway-blue w3-padding-large" id="footer">
         <p class="w3-center logo">© 2023 - Cymbal <span>Insurance</span> - All rights reserved</p>
       </div>
@@ -174,6 +154,21 @@
           }
         }
       </script>
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+      <script>
+        $(document).ready(() => {
+      document.querySelector('df-messenger').addEventListener('click', function (event) {
+        $dfMessengerWrapper = document.querySelector('df-messenger').shadowRoot.
+        querySelector('.wrapper').querySelector('.chat-bubble-default-wrapper').
+        querySelector('df-messenger-chat-bubble').shadowRoot.querySelector('.container').
+        querySelector('.chat-wrapper');
+        $dfMessengerWrapper.style.height = "79vh";
+        $dfMessengerWrapper.style.width = "97vw";
+      });
+    });
+      </script>
+    </div>
+  </main>
 </body>
 
 </html>
