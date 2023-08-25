@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -10,6 +11,67 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <style>
+        .navbar {
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        .navbar a {
+            float: left;
+            font-size: 16px;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+
+        .dropdown .dropbtn {
+            font-size: 16px;
+            border: none;
+            outline: none;
+            color: black;
+            padding: 12px 12px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+        }
+
+        .navbar a:hover,
+        .dropdown:hover .dropbtn {
+            background-color: white;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            float: none;
+            color: black;
+            padding: 12px 12px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
         a:link {
             text-decoration: none;
         }
@@ -28,73 +90,84 @@
     </style>
     <title>Cymbal Insurance</title>
 </head>
+
 <body>
     <header class="header" id="top">
         <div class="w3-top">
             <div class="w3-bar  w3-card header">
-              <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
-              <img src ="logo.png" href="#top" height="55px" class="w3-bar-item w3-button w3-padding-large " />
-              <span class="w3-right">
-              
-             <a href="#home" style="color:#0000FF"class="w3-bar-item w3-button w3-padding-large w3-hide-small">Analytics Hub</a>
-              <a href="index.html" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Home</a>
-              <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Invest</a>
-              <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Admin</a>
-              
-              <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Contact</a>
-            </span>
+                <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right"
+                    href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i
+                        class="fa fa-bars"></i></a>
+                <img src="logo.png" href="#top" height="55px" class="w3-bar-item w3-button w3-padding-large " />
+                <span class="w3-right" width="100px">
+                    <div class="dropdown">
+                        <button class="dropbtn">Login
+                            <i class="fa fa-caret-down"></i>
+                        </button>
+                        <div class="dropdown-content">
+                            <a href="index.html">Customer</a>
+                            <a href="agent.html">Agent</a>
+                            <a href="underwriter.html">Underwriter</a>
+                            <a href="analytics.html">Analytics</a>
+                        </div>
+                    </div>
+                    <a href="index.html" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Home</a>
+                    <a href="#home" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Invest</a>
+                    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small">Contact</a>
+                </span>
             </div>
-          </div>
-  
-         
-    </header>
-<main>
-    <div  class="w3-animate-left " id="home">
-        <div class="hero-section-main">
-           <div class="hero-section-into-text w3-margin-top">
-               <h2 class="gOb7ke qtvLPe"><h2>Welcome Back,Sunil<span class="ql-cursor">&#xFEFF;</span></h2></h2>
-             
-            
-
-               <div class="w3-container">
-  
-  <img src="UW_Analytics_1.png"  style="width:100%">
-               </div>
- <p = ">
-                <div class="w3-container">
-  
-  <img src="analytics-2.png" style="width:100%">
-               </div>
-
- 
-</div>
-           </div>
-        </div>    
         </div>
-    
+    </header>
+    <main>
+        <div class="w3-animate-left " id="home">
+            <div class="hero-section-main">
+                <div class="hero-section-into-text w3-margin-top">
+                    <h2 class="gOb7ke qtvLPe">
+                        <h2>Welcome Back,Sunil<span class="ql-cursor">&#xFEFF;</span></h2>
+                    </h2>
+
+
+
+                    <div class="w3-container">
+
+                        <img src="UW_Analytics_1.png" style="width:100%">
+                    </div>
+                    <p=">
+                        <div class=" w3-container">
+
+                            <img src="analytics-2.png" style="width:100%">
+                        </div>
+
+
+                </div>
+            </div>
+        </div>
+        </div>
+
+        </div>
+    </main>
+
+
+
     </div>
-  </main>
-  
-  
-    
-     </div>
-     
-    
-   
-
-   </div>
-<!-- Customer Feedback-->
 
 
-</div>
 
-</div><br>
-  
+
+    </div>
+    <!-- Customer Feedback-->
+
+
+    </div>
+
+    </div><br>
+
 
     <div class=" w3-highway-blue w3-padding-large" id="footer">
         <p class="w3-center logo">© 2023 - Cymbal <span>Insurance</span> - All rights reserved</p>
-      </div>
-      
-    
+    </div>
+
+
 </body>
+
 </html>
